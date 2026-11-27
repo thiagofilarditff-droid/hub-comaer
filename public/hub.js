@@ -29,6 +29,13 @@
       var l2 = rows(8, 52, 7, [22, 27, 17]), r2 = rows(52, 52, 7, [12, 9, 11]);
       return l1 + r1 + '<line x1="8" x2="64" y1="48.5" y2="48.5" stroke="' + BAR + '" stroke-width=".8"/>' + l2 + r2 + total(8, 64, 76);
     },
+    dfc: function () { // três blocos de atividades (operacional, investimento, financiamento) e geração líquida
+      function block(y) {
+        return bar(8, y, 30, 3.2, INK) + bar(52, y, 12, 3.2, INK) +
+          rows(12, y + 6, 5.2, [20, 16]) + rows(52, y + 6, 5.2, [10, 9]);
+      }
+      return block(26) + block(43) + block(60) + total(8, 64, 77);
+    },
     rg: function () { // texto corrido com gráfico
       var ln = rows(8, 28, 6, [56, 56, 56, 34]);
       var chart = '<rect x="8" y="55" width="56" height="20" rx="1.5" fill="none" stroke="' + BAR + '" stroke-width=".8"/>' +

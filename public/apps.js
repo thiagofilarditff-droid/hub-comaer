@@ -1,5 +1,5 @@
 // Para incluir um novo aplicativo no portal, acrescente um item nesta lista.
-// sheet: bp | bo | dvp | rg  (desenho da miniatura de folha)  ·  entrada: frase "Recebe ..."
+// sheet: bp | bo | dvp | dfc | rg  (desenho da miniatura de folha)  ·  entrada: frase "Recebe ..."
 window.HUB_APPS = [
   {
     id: 'bp',
@@ -27,6 +27,15 @@ window.HUB_APPS = [
     description: 'Revisão analítica da DVP com variações, impactos, notas explicativas, transferências e resultado financeiro.',
     entrada: 'Recebe o BGU-DVP do SIAFI.',
     url: 'https://dvp-comaer.vercel.app'
+  },
+  {
+    id: 'dfc',
+    code: 'DFC',
+    sheet: 'dfc',
+    title: 'Demonstração dos Fluxos de Caixa',
+    description: 'Diagramação da DFC, prévia editável da nota explicativa com a Tabela 34, conferência dos totais e exportação em Word.',
+    entrada: 'Recebe o BGU-DFC do SIAFI.',
+    url: 'https://dfc-comaer.vercel.app'
   },
   {
     id: 'rg',
