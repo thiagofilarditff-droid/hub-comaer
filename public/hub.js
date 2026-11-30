@@ -24,6 +24,11 @@
       return rows(8, 28, 6.8, [13, 10, 13, 9, 12, 11]) + rows(30, 28, 6.8, [12, 13, 9, 13, 10, 12]) +
         rows(50, 28, 6.8, [14, 9, 12, 13, 11, 13]) + total(8, 64, 71);
     },
+    bf: function () { // ingressos | dispêndios, cada coluna com cabeçalho e total
+      return bar(8, 26, 25, 3.2, INK) + bar(40, 26, 24, 3.2, INK) +
+        rows(8, 34, 7, [20, 14, 18, 12]) + rows(40, 34, 7, [18, 20, 12, 16]) +
+        total(8, 33, 66) + total(40, 64, 66);
+    },
     dvp: function () { // aumentativas, diminutivas e resultado
       var l1 = rows(8, 28, 7, [24, 19, 26]), r1 = rows(54, 28, 7, [10, 10, 9]).replace(/x="54"/g, 'x="54"');
       var l2 = rows(8, 52, 7, [22, 27, 17]), r2 = rows(52, 52, 7, [12, 9, 11]);
