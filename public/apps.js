@@ -1,5 +1,5 @@
 // Para incluir um novo aplicativo no portal, acrescente um item nesta lista.
-// sheet: bp | bo | dvp | dfc | rg  (desenho da miniatura de folha)  ·  entrada: frase "Recebe ..."
+// sheet: bp | bo | bf | dvp | dfc | rg  (desenho da miniatura de folha)  ·  entrada: frase "Recebe ..."
 window.HUB_APPS = [
   {
     id: 'bp',
@@ -18,6 +18,15 @@ window.HUB_APPS = [
     description: 'Diagramação de receitas, despesas e restos a pagar, Tabelas 21 a 28 e conferência de integridade entre o BO e as tabelas.',
     entrada: 'Recebe o BGU-BO do SIAFI e o arquivo base das tabelas.',
     url: 'https://balanco-orcamentario-comaer.vercel.app'
+  },
+  {
+    id: 'bf',
+    code: 'BF',
+    sheet: 'bf',
+    title: 'Balanço Financeiro',
+    description: 'Diagramação do BF, prévia editável da nota explicativa com a Tabela 33 (resultado financeiro), conferência dos totais e exportação em Word.',
+    entrada: 'Recebe o BGU-BF do SIAFI.',
+    url: 'https://balanco-financeiro-comaer.vercel.app'
   },
   {
     id: 'dvp',
