@@ -90,7 +90,7 @@
 
     var go = document.createElement('span');
     go.className = 'go';
-    go.innerHTML = 'Abrir ' + OUT;
+    go.innerHTML = OUT;
     a.appendChild(go);
 
     li.appendChild(a);
