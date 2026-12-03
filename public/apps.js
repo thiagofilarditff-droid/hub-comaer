@@ -1,5 +1,5 @@
 // Para incluir um novo aplicativo no portal, acrescente um item nesta lista.
-// sheet: bp | bo | bf | dvp | dfc | rg  (desenho da miniatura de folha)  ·  entrada: frase "Recebe ..."
+// sheet: bp | bo | bf | dvp | dfc | ne | rg  (desenho da miniatura de folha)  ·  entrada: frase "Recebe ..."
 window.HUB_APPS = [
   {
     id: 'bp',
@@ -45,6 +45,15 @@ window.HUB_APPS = [
     description: 'Diagramação da DFC, prévia editável da nota explicativa com a Tabela 34, conferência dos totais e exportação em Word.',
     entrada: 'Recebe o BGU-DFC do SIAFI.',
     url: 'https://dfc-comaer.vercel.app'
+  },
+  {
+    id: 'ne',
+    code: 'NE',
+    sheet: 'ne',
+    title: 'Notas Explicativas',
+    description: 'Consolidação das demonstrações diagramadas e das notas explicativas em um único documento, com sumário e lista de tabelas, prévia editável, três paletas de cores e exportação em Word.',
+    entrada: 'Recebe os arquivos Word do BP, da DVP, do BO, do BF e da DFC.',
+    url: 'https://consolidador-decon-comaer-sucont1.vercel.app'
   },
   {
     id: 'rg',

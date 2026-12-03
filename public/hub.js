@@ -41,6 +41,13 @@
       }
       return block(26) + block(43) + block(60) + total(8, 64, 77);
     },
+    ne: function () { // notas: títulos numerados, texto e uma tabela
+      return bar(8, 26, 30, 3.2, INK) + rows(8, 33, 5.4, [56, 56, 40]) +
+        bar(8, 52, 22, 3.2, INK) +
+        '<rect x="8" y="58" width="56" height="18" rx="1.5" fill="none" stroke="' + BAR + '" stroke-width=".8"/>' +
+        '<line x1="8" x2="64" y1="64" y2="64" stroke="' + BAR + '" stroke-width=".8"/>' +
+        rows(12, 66.5, 4.2, [22, 30]) + total(8, 64, 80);
+    },
     rg: function () { // texto corrido com gráfico
       var ln = rows(8, 28, 6, [56, 56, 56, 34]);
       var chart = '<rect x="8" y="55" width="56" height="20" rx="1.5" fill="none" stroke="' + BAR + '" stroke-width=".8"/>' +
